@@ -1,0 +1,33 @@
+package Day3programs;
+//abstract class employee with abstract methods calculateSalary() and displayInfo().
+
+abstract class Employee
+{
+	int empid;
+	int empsalary;
+	
+	abstract void calculateSalary();
+	abstract void displayInfo();
+}
+
+class newEmployee extends Employee
+{
+	
+	@Override
+	void calculateSalary() {
+		// TODO Auto-generated method stub
+		
+	}
+	@Override
+	void displayInfo() {
+		// TODO Auto-generated method stub
+		
+	}
+}
+public class e5 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		newEmployee obj = new newEmployee();	}
+
+}

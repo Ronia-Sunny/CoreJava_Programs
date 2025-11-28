@@ -1,0 +1,11 @@
+package Day2Programs;
+//copy elements of an array to new array
+
+public class e16 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

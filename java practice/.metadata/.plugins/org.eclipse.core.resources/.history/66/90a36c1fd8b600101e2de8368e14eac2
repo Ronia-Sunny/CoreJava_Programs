@@ -1,0 +1,26 @@
+package Day4Programs;
+
+import java.util.Scanner;
+
+//exception handling
+//compile time error
+//runtime error
+//checked exception
+//unchecked exception
+public class p1_exceptionhandling {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		int a, b, c;
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter first number:");
+		a = sc.nextInt();
+		System.out.println("Enter second number:");
+		b = sc.nextInt();
+		c = a + b;
+		System.out.println("The result is: " + c);
+		System.out.println("Rest of the code");
+		
+	}
+
+}

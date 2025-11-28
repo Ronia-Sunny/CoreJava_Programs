@@ -1,0 +1,10 @@
+
+public class e5_welcomeprint {
+
+	public static void main(String[] args) 
+	{
+		//print welcome to java between stars
+
+	}
+
+}

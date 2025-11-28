@@ -1,0 +1,26 @@
+package Day4Programs;
+
+class myexception extends Exception {
+    public myexception(String message) {
+        super(message);
+    }
+}
+
+public class p7_customexception {
+
+	public static void main(String[] args) throws myexception
+	{
+		// TODO Auto-generated method stub
+		int a = -10;
+		if(a<0)
+		{
+			throw new myexception("A can't be negative");
+		}
+		else
+		{
+			System.out.println("A is valid ");
+		}
+		System.out.println("Rest of the code");
+	}
+
+}

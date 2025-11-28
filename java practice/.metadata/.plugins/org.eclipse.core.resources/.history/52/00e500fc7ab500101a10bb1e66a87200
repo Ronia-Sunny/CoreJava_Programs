@@ -1,0 +1,11 @@
+package Day2Programs;
+//accept password from user and check atleast it has eight characters in length and one nmerals atleast
+
+public class e21 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

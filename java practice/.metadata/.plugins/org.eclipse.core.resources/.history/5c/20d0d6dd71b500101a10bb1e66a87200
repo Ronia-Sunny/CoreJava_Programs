@@ -1,0 +1,18 @@
+package Day2Programs;
+//array size to be user input and print it
+//enter array limit 4
+//element of...same as previous10,20,30,40
+//display array elements
+//10
+//20
+//30
+//40
+
+public class e14 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

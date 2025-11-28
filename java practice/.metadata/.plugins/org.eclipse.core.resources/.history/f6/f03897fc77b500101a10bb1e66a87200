@@ -1,0 +1,26 @@
+package Day2Programs;
+//read following string and capture the order no and store in a variable and print.
+//Your order number is 212
+
+public class e19 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		String s = "Your order number is 212";
+		int len = s.length();
+		String s1 = s.strip();
+		char num = 0;
+		int i;
+		for(i=0;i<len;i++)
+		{
+			if(s1.charAt(i) == 1 || s1.charAt(i) == 2 || s1.charAt(i) == 3 || s1.charAt(i) == 4 ||
+					s1.charAt(i) == 5 || s1.charAt(i) == 6 || s1.charAt(i) ==7 || s1.charAt(i) == 8
+					|| s1.charAt(i) == 9 || s1.charAt(i) == 0)
+{
+	num = s1.charAt(i);
+}
+		}
+		System.out.println(num);
+	}
+
+}

@@ -1,0 +1,14 @@
+package Day4Programs;
+
+public class p3_arrayindexoutofbound {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		int no[] = new int[4];
+		no[10] = 10;
+		System.out.println("Value of no[10]" + no[10]);
+		System.out.println("Rest of the code");
+
+	}
+
+}

@@ -1,0 +1,18 @@
+package Day4Programs;
+
+import java.io.File;
+
+//create a method that reads a file and throws an exception if the file is not found.
+public class e2 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		String filepath = " file1.txt";
+		try
+		{
+			File file= new (file);
+		}
+
+	}
+
+}

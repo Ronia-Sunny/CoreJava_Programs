@@ -1,0 +1,21 @@
+
+//define class student to store data such as roll no,student name,course enrolled.Assign 
+//values to the class with following values using method assignValues
+//rollno=101,student name="test",course enrolled="perl programming"
+//print the above using printValues() method
+
+package Day2Programs;
+
+class student
+{
+	
+}
+
+public class e1 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

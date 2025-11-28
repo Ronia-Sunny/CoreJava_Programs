@@ -1,0 +1,9 @@
+
+public class e6_detailprint {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+//print name age dob and hi name welcome to java training
+	}
+
+}

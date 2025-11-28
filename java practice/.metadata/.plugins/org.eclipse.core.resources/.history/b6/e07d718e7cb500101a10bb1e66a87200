@@ -1,0 +1,26 @@
+package Day2Programs;
+
+public class p12_stringbuffer {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		StringBuffer sb = new StringBuffer("Hi");
+		System.out.println("Initial value:");
+		System.out.println(sb);
+		System.out.println("Updated string");
+		sb.append("user");
+		System.out.println(sb);
+		System.out.println("Inserting new string");
+		sb.insert(3, "user");
+		System.out.println(sb);
+		System.out.println("Replacing string");
+		sb.replace(3, 6, "old");
+		System.out.println(sb);
+		//string.append()
+ // to add a string to givrn string
+		// s.insert(3,"string") to add in middle anywhere
+		//replacing string
+		//s.replace(3,6,"old")
+		}
+
+}

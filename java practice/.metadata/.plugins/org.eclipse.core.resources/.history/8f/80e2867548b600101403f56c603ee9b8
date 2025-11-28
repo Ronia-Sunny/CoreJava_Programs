@@ -1,0 +1,19 @@
+package Day3programs;
+//abstract class employee with abstract methods calculateSalary() and displayInfo().
+
+abstract class Employee
+{
+	int empid;
+	int empsalary;
+	
+	abstract void calculateSalary();
+	
+}
+public class e5 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
